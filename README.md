@@ -12,7 +12,7 @@
 
 ## About Me
 
-- 🎓 2nd-year Information Technology student
+- 🎓 3rd-year Information Technology student
 - 💼 Working on projects with **Java / Spring Boot**, practicing **DSA with C++**
 - 💬 Ask me about **JavaScript, TypeScript, Node.js** and **Discord bots**
 - 🎯 Looking for a **backend internship** in Summer 2027
